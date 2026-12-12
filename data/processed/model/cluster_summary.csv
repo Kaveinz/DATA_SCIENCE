@@ -1,0 +1,5 @@
+cluster,cluster_label,cluster_narrative,n_provinces,provinces,median_price,mean_cv,mean_spike
+0,"Sangat mahal, stabil",Zona harga tinggi & stabil,6,"Kalimantan Timur, Kalimantan Utara, Maluku, Maluku Utara, Papua, Papua Barat",44490.51279920213,0.12110604345133667,0.03232491134751773
+1,"Murah, bergejolak",Lumbung pangan bergejolak,17,"Aceh, Bali, Banten, Bengkulu, DI Yogyakarta, Jawa Tengah, Jawa Timur, Lampung, Nusa Tenggara Barat, Riau, Sulawesi Barat, Sulawesi Selatan, Sulawesi Tengah, Sulawesi Utara, Sumatera Barat, Sumatera Selatan, Sumatera Utara",34391.81349734042,0.15273022432335612,0.02995541301627034
+2,"Menengah, bergejolak dengan lonjakan harga sering",Zona krisis harga,2,"Gorontalo, Jambi",35762.300531914894,0.15745604153996712,0.05980718085106383
+3,"Menengah, stabil",Zona transisi & stabil,9,"DKI Jakarta, Jawa Barat, Kalimantan Barat, Kalimantan Selatan, Kalimantan Tengah, Kepulauan Bangka Belitung, Kepulauan Riau, Nusa Tenggara Timur, Sulawesi Tenggara",37311.835106382976,0.13319014791246703,0.022022754137115838

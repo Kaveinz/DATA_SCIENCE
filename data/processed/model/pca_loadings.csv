@@ -1,0 +1,6 @@
+feature,PC1,PC2
+median_mean_price,-0.462,0.651
+cv_price_mean,0.393,-0.26
+spike_freq_mean,0.634,0.652
+max_rolling_vol_30_mean,0.144,0.268
+range_ratio_mean,0.458,-0.107

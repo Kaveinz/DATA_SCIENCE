@@ -1,0 +1,12 @@
+{
+  "total_rows_raw": 472101,
+  "total_rows_panel": 511360,
+  "n_provinces": 34,
+  "n_commodities": 10,
+  "date_min": "2022-01-01",
+  "date_max": "2026-02-12",
+  "avg_pct_imputed": 100.0,
+  "combos_below_90pct": 0,
+  "avg_spike_freq": 0.03,
+  "avg_price": 43861.5
+}

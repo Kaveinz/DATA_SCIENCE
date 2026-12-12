@@ -1,0 +1,163 @@
+{
+  "k": 4,
+  "random_state": 42,
+  "features": [
+    "median_mean_price",
+    "cv_price_mean",
+    "spike_freq_mean",
+    "max_rolling_vol_30_mean",
+    "range_ratio_mean"
+  ],
+  "n_provinces": 34,
+  "n_commodities": 10,
+  "explained_variance": [
+    0.4593977780405701,
+    0.3767269899057212
+  ],
+  "metrics": {
+    "silhouette": 0.40279241795950993,
+    "davies_bouldin": 0.6994193063269933,
+    "calinski_harabasz": 31.277816682784106
+  },
+  "stability": {
+    "n_bootstrap": 200,
+    "k_final_mean_ari": 0.6943201088681228,
+    "interpretation": "cukup stabil",
+    "by_k": [
+      {
+        "k": 2,
+        "mean_ari": 0.4186,
+        "std_ari": 0.4002,
+        "min_ari": -0.0881,
+        "n_runs": 200
+      },
+      {
+        "k": 3,
+        "mean_ari": 0.5471,
+        "std_ari": 0.2804,
+        "min_ari": -0.0588,
+        "n_runs": 200
+      },
+      {
+        "k": 4,
+        "mean_ari": 0.6943,
+        "std_ari": 0.227,
+        "min_ari": 0.2242,
+        "n_runs": 200
+      },
+      {
+        "k": 5,
+        "mean_ari": 0.7198,
+        "std_ari": 0.2011,
+        "min_ari": 0.2672,
+        "n_runs": 200
+      },
+      {
+        "k": 6,
+        "mean_ari": 0.7197,
+        "std_ari": 0.1555,
+        "min_ari": 0.2831,
+        "n_runs": 200
+      },
+      {
+        "k": 7,
+        "mean_ari": 0.735,
+        "std_ari": 0.1507,
+        "min_ari": 0.3403,
+        "n_runs": 200
+      }
+    ]
+  },
+  "clusters": {
+    "0": {
+      "label": "Sangat mahal, stabil",
+      "narrative": "Zona harga tinggi & stabil",
+      "recommendation": "Fokus pada **efisiensi logistik dan subsidi transportasi**. Harga tinggi lebih karena jarak distribusi yang jauh, bukan kelangkaan pasokan.",
+      "price_level": "tinggi",
+      "volatility_level": "rendah",
+      "spike_level": "rendah",
+      "n_provinces": 6,
+      "provinces": [
+        "Kalimantan Timur",
+        "Kalimantan Utara",
+        "Maluku",
+        "Maluku Utara",
+        "Papua",
+        "Papua Barat"
+      ],
+      "median_price": 44045.42193040781,
+      "cv": 0.12110604345133667,
+      "spike_freq": 0.03232491134751773
+    },
+    "1": {
+      "label": "Murah, bergejolak",
+      "narrative": "Lumbung pangan bergejolak",
+      "recommendation": "Perkuat **Cadangan Pangan Pemerintah (CPP)** dan peringatan dini cuaca. Harga bergejolak karena fluktuasi produksi musiman.",
+      "price_level": "rendah",
+      "volatility_level": "tinggi",
+      "spike_level": "rendah",
+      "n_provinces": 17,
+      "provinces": [
+        "Aceh",
+        "Bali",
+        "Banten",
+        "Bengkulu",
+        "DI Yogyakarta",
+        "Jawa Tengah",
+        "Jawa Timur",
+        "Lampung",
+        "Nusa Tenggara Barat",
+        "Riau",
+        "Sulawesi Barat",
+        "Sulawesi Selatan",
+        "Sulawesi Tengah",
+        "Sulawesi Utara",
+        "Sumatera Barat",
+        "Sumatera Selatan",
+        "Sumatera Utara"
+      ],
+      "median_price": 34025.090445087604,
+      "cv": 0.15273022432335612,
+      "spike_freq": 0.02995541301627034
+    },
+    "2": {
+      "label": "Menengah, bergejolak dengan lonjakan harga sering",
+      "narrative": "Zona krisis harga",
+      "recommendation": "Lakukan **operasi pasar darurat** dan penindakan penimbunan. Lonjakan harga sangat sering (di atas 5% hampir tiap minggu).",
+      "price_level": "rendah",
+      "volatility_level": "tinggi",
+      "spike_level": "tinggi",
+      "n_provinces": 2,
+      "provinces": [
+        "Gorontalo",
+        "Jambi"
+      ],
+      "median_price": 35762.300531914894,
+      "cv": 0.15745604153996712,
+      "spike_freq": 0.05980718085106383
+    },
+    "3": {
+      "label": "Menengah, stabil",
+      "narrative": "Zona transisi & stabil",
+      "recommendation": "Cukup lakukan **pemantauan rutin**. Harga relatif stabil dan terkendali, tidak membutuhkan intervensi besar.",
+      "price_level": "rendah",
+      "volatility_level": "rendah",
+      "spike_level": "rendah",
+      "n_provinces": 9,
+      "provinces": [
+        "DKI Jakarta",
+        "Jawa Barat",
+        "Kalimantan Barat",
+        "Kalimantan Selatan",
+        "Kalimantan Tengah",
+        "Kepulauan Bangka Belitung",
+        "Kepulauan Riau",
+        "Nusa Tenggara Timur",
+        "Sulawesi Tenggara"
+      ],
+      "median_price": 37402.00576241135,
+      "cv": 0.13319014791246703,
+      "spike_freq": 0.022022754137115838
+    }
+  }
+}

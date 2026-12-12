@@ -1,0 +1,341 @@
+commodity,province,n_days_span,n_observed,n_missing_before,n_missing_after,pct_filled
+Bawang Merah,Aceh,1504,1396,108,0,100.0
+Bawang Merah,Bali,1504,1396,108,0,100.0
+Bawang Merah,Banten,1504,1392,112,0,100.0
+Bawang Merah,Bengkulu,1504,1384,120,0,100.0
+Bawang Merah,DI Yogyakarta,1504,1396,108,0,100.0
+Bawang Merah,DKI Jakarta,1504,1388,116,0,100.0
+Bawang Merah,Gorontalo,1504,1396,108,0,100.0
+Bawang Merah,Jambi,1504,1373,131,0,100.0
+Bawang Merah,Jawa Barat,1504,1397,107,0,100.0
+Bawang Merah,Jawa Tengah,1504,1401,103,0,100.0
+Bawang Merah,Jawa Timur,1504,1401,103,0,100.0
+Bawang Merah,Kalimantan Barat,1504,1389,115,0,100.0
+Bawang Merah,Kalimantan Selatan,1504,1383,121,0,100.0
+Bawang Merah,Kalimantan Tengah,1504,1385,119,0,100.0
+Bawang Merah,Kalimantan Timur,1504,1380,124,0,100.0
+Bawang Merah,Kalimantan Utara,1504,1362,142,0,100.0
+Bawang Merah,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Bawang Merah,Kepulauan Riau,1504,1386,118,0,100.0
+Bawang Merah,Lampung,1504,1395,109,0,100.0
+Bawang Merah,Maluku,1504,1371,133,0,100.0
+Bawang Merah,Maluku Utara,1504,1378,126,0,100.0
+Bawang Merah,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Bawang Merah,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Bawang Merah,Papua,1504,1394,110,0,100.0
+Bawang Merah,Papua Barat,1504,1396,108,0,100.0
+Bawang Merah,Riau,1504,1391,113,0,100.0
+Bawang Merah,Sulawesi Barat,1504,1395,109,0,100.0
+Bawang Merah,Sulawesi Selatan,1504,1394,110,0,100.0
+Bawang Merah,Sulawesi Tengah,1504,1387,117,0,100.0
+Bawang Merah,Sulawesi Tenggara,1504,1398,106,0,100.0
+Bawang Merah,Sulawesi Utara,1504,1394,110,0,100.0
+Bawang Merah,Sumatera Barat,1504,1370,134,0,100.0
+Bawang Merah,Sumatera Selatan,1504,1380,124,0,100.0
+Bawang Merah,Sumatera Utara,1504,1397,107,0,100.0
+Bawang Putih,Aceh,1504,1396,108,0,100.0
+Bawang Putih,Bali,1504,1396,108,0,100.0
+Bawang Putih,Banten,1504,1392,112,0,100.0
+Bawang Putih,Bengkulu,1504,1384,120,0,100.0
+Bawang Putih,DI Yogyakarta,1504,1396,108,0,100.0
+Bawang Putih,DKI Jakarta,1504,1388,116,0,100.0
+Bawang Putih,Gorontalo,1504,1396,108,0,100.0
+Bawang Putih,Jambi,1504,1373,131,0,100.0
+Bawang Putih,Jawa Barat,1504,1397,107,0,100.0
+Bawang Putih,Jawa Tengah,1504,1401,103,0,100.0
+Bawang Putih,Jawa Timur,1504,1401,103,0,100.0
+Bawang Putih,Kalimantan Barat,1504,1389,115,0,100.0
+Bawang Putih,Kalimantan Selatan,1504,1383,121,0,100.0
+Bawang Putih,Kalimantan Tengah,1504,1385,119,0,100.0
+Bawang Putih,Kalimantan Timur,1504,1380,124,0,100.0
+Bawang Putih,Kalimantan Utara,1504,1362,142,0,100.0
+Bawang Putih,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Bawang Putih,Kepulauan Riau,1504,1386,118,0,100.0
+Bawang Putih,Lampung,1504,1395,109,0,100.0
+Bawang Putih,Maluku,1504,1371,133,0,100.0
+Bawang Putih,Maluku Utara,1504,1378,126,0,100.0
+Bawang Putih,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Bawang Putih,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Bawang Putih,Papua,1504,1394,110,0,100.0
+Bawang Putih,Papua Barat,1504,1396,108,0,100.0
+Bawang Putih,Riau,1504,1391,113,0,100.0
+Bawang Putih,Sulawesi Barat,1504,1395,109,0,100.0
+Bawang Putih,Sulawesi Selatan,1504,1394,110,0,100.0
+Bawang Putih,Sulawesi Tengah,1504,1387,117,0,100.0
+Bawang Putih,Sulawesi Tenggara,1504,1398,106,0,100.0
+Bawang Putih,Sulawesi Utara,1504,1394,110,0,100.0
+Bawang Putih,Sumatera Barat,1504,1370,134,0,100.0
+Bawang Putih,Sumatera Selatan,1504,1380,124,0,100.0
+Bawang Putih,Sumatera Utara,1504,1397,107,0,100.0
+Beras,Aceh,1504,1396,108,0,100.0
+Beras,Bali,1504,1396,108,0,100.0
+Beras,Banten,1504,1392,112,0,100.0
+Beras,Bengkulu,1504,1384,120,0,100.0
+Beras,DI Yogyakarta,1504,1396,108,0,100.0
+Beras,DKI Jakarta,1504,1388,116,0,100.0
+Beras,Gorontalo,1504,1396,108,0,100.0
+Beras,Jambi,1504,1373,131,0,100.0
+Beras,Jawa Barat,1504,1397,107,0,100.0
+Beras,Jawa Tengah,1504,1401,103,0,100.0
+Beras,Jawa Timur,1504,1401,103,0,100.0
+Beras,Kalimantan Barat,1504,1389,115,0,100.0
+Beras,Kalimantan Selatan,1504,1383,121,0,100.0
+Beras,Kalimantan Tengah,1504,1385,119,0,100.0
+Beras,Kalimantan Timur,1504,1380,124,0,100.0
+Beras,Kalimantan Utara,1504,1362,142,0,100.0
+Beras,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Beras,Kepulauan Riau,1504,1386,118,0,100.0
+Beras,Lampung,1504,1395,109,0,100.0
+Beras,Maluku,1504,1371,133,0,100.0
+Beras,Maluku Utara,1504,1378,126,0,100.0
+Beras,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Beras,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Beras,Papua,1504,1394,110,0,100.0
+Beras,Papua Barat,1504,1396,108,0,100.0
+Beras,Riau,1504,1391,113,0,100.0
+Beras,Sulawesi Barat,1504,1395,109,0,100.0
+Beras,Sulawesi Selatan,1504,1394,110,0,100.0
+Beras,Sulawesi Tengah,1504,1387,117,0,100.0
+Beras,Sulawesi Tenggara,1504,1398,106,0,100.0
+Beras,Sulawesi Utara,1504,1394,110,0,100.0
+Beras,Sumatera Barat,1504,1370,134,0,100.0
+Beras,Sumatera Selatan,1504,1380,124,0,100.0
+Beras,Sumatera Utara,1504,1397,107,0,100.0
+Cabai Merah,Aceh,1504,1396,108,0,100.0
+Cabai Merah,Bali,1504,1396,108,0,100.0
+Cabai Merah,Banten,1504,1392,112,0,100.0
+Cabai Merah,Bengkulu,1504,1386,118,0,100.0
+Cabai Merah,DI Yogyakarta,1504,1396,108,0,100.0
+Cabai Merah,DKI Jakarta,1504,1388,116,0,100.0
+Cabai Merah,Gorontalo,1504,1396,108,0,100.0
+Cabai Merah,Jambi,1504,1373,131,0,100.0
+Cabai Merah,Jawa Barat,1504,1397,107,0,100.0
+Cabai Merah,Jawa Tengah,1504,1401,103,0,100.0
+Cabai Merah,Jawa Timur,1504,1401,103,0,100.0
+Cabai Merah,Kalimantan Barat,1504,1389,115,0,100.0
+Cabai Merah,Kalimantan Selatan,1504,1383,121,0,100.0
+Cabai Merah,Kalimantan Tengah,1504,1385,119,0,100.0
+Cabai Merah,Kalimantan Timur,1504,1380,124,0,100.0
+Cabai Merah,Kalimantan Utara,1504,1362,142,0,100.0
+Cabai Merah,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Cabai Merah,Kepulauan Riau,1504,1386,118,0,100.0
+Cabai Merah,Lampung,1504,1395,109,0,100.0
+Cabai Merah,Maluku,1504,1371,133,0,100.0
+Cabai Merah,Maluku Utara,1504,1378,126,0,100.0
+Cabai Merah,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Cabai Merah,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Cabai Merah,Papua,1504,1394,110,0,100.0
+Cabai Merah,Papua Barat,1504,1396,108,0,100.0
+Cabai Merah,Riau,1504,1391,113,0,100.0
+Cabai Merah,Sulawesi Barat,1504,1395,109,0,100.0
+Cabai Merah,Sulawesi Selatan,1504,1394,110,0,100.0
+Cabai Merah,Sulawesi Tengah,1504,1387,117,0,100.0
+Cabai Merah,Sulawesi Tenggara,1504,1398,106,0,100.0
+Cabai Merah,Sulawesi Utara,1504,1394,110,0,100.0
+Cabai Merah,Sumatera Barat,1504,1370,134,0,100.0
+Cabai Merah,Sumatera Selatan,1504,1380,124,0,100.0
+Cabai Merah,Sumatera Utara,1504,1397,107,0,100.0
+Cabai Rawit,Aceh,1504,1396,108,0,100.0
+Cabai Rawit,Bali,1504,1396,108,0,100.0
+Cabai Rawit,Banten,1504,1392,112,0,100.0
+Cabai Rawit,Bengkulu,1504,1386,118,0,100.0
+Cabai Rawit,DI Yogyakarta,1504,1396,108,0,100.0
+Cabai Rawit,DKI Jakarta,1504,1388,116,0,100.0
+Cabai Rawit,Gorontalo,1504,1396,108,0,100.0
+Cabai Rawit,Jambi,1504,1373,131,0,100.0
+Cabai Rawit,Jawa Barat,1504,1397,107,0,100.0
+Cabai Rawit,Jawa Tengah,1504,1401,103,0,100.0
+Cabai Rawit,Jawa Timur,1504,1401,103,0,100.0
+Cabai Rawit,Kalimantan Barat,1504,1389,115,0,100.0
+Cabai Rawit,Kalimantan Selatan,1504,1383,121,0,100.0
+Cabai Rawit,Kalimantan Tengah,1504,1385,119,0,100.0
+Cabai Rawit,Kalimantan Timur,1504,1380,124,0,100.0
+Cabai Rawit,Kalimantan Utara,1504,1362,142,0,100.0
+Cabai Rawit,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Cabai Rawit,Kepulauan Riau,1504,1386,118,0,100.0
+Cabai Rawit,Lampung,1504,1395,109,0,100.0
+Cabai Rawit,Maluku,1504,1371,133,0,100.0
+Cabai Rawit,Maluku Utara,1504,1378,126,0,100.0
+Cabai Rawit,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Cabai Rawit,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Cabai Rawit,Papua,1504,1394,110,0,100.0
+Cabai Rawit,Papua Barat,1504,1396,108,0,100.0
+Cabai Rawit,Riau,1504,1391,113,0,100.0
+Cabai Rawit,Sulawesi Barat,1504,1395,109,0,100.0
+Cabai Rawit,Sulawesi Selatan,1504,1394,110,0,100.0
+Cabai Rawit,Sulawesi Tengah,1504,1387,117,0,100.0
+Cabai Rawit,Sulawesi Tenggara,1504,1398,106,0,100.0
+Cabai Rawit,Sulawesi Utara,1504,1394,110,0,100.0
+Cabai Rawit,Sumatera Barat,1504,1370,134,0,100.0
+Cabai Rawit,Sumatera Selatan,1504,1380,124,0,100.0
+Cabai Rawit,Sumatera Utara,1504,1397,107,0,100.0
+Daging Ayam,Aceh,1504,1396,108,0,100.0
+Daging Ayam,Bali,1504,1396,108,0,100.0
+Daging Ayam,Banten,1504,1392,112,0,100.0
+Daging Ayam,Bengkulu,1504,1384,120,0,100.0
+Daging Ayam,DI Yogyakarta,1504,1396,108,0,100.0
+Daging Ayam,DKI Jakarta,1504,1388,116,0,100.0
+Daging Ayam,Gorontalo,1504,1396,108,0,100.0
+Daging Ayam,Jambi,1504,1373,131,0,100.0
+Daging Ayam,Jawa Barat,1504,1397,107,0,100.0
+Daging Ayam,Jawa Tengah,1504,1401,103,0,100.0
+Daging Ayam,Jawa Timur,1504,1401,103,0,100.0
+Daging Ayam,Kalimantan Barat,1504,1389,115,0,100.0
+Daging Ayam,Kalimantan Selatan,1504,1383,121,0,100.0
+Daging Ayam,Kalimantan Tengah,1504,1385,119,0,100.0
+Daging Ayam,Kalimantan Timur,1504,1380,124,0,100.0
+Daging Ayam,Kalimantan Utara,1504,1362,142,0,100.0
+Daging Ayam,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Daging Ayam,Kepulauan Riau,1504,1386,118,0,100.0
+Daging Ayam,Lampung,1504,1395,109,0,100.0
+Daging Ayam,Maluku,1504,1371,133,0,100.0
+Daging Ayam,Maluku Utara,1504,1378,126,0,100.0
+Daging Ayam,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Daging Ayam,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Daging Ayam,Papua,1504,1394,110,0,100.0
+Daging Ayam,Papua Barat,1504,1396,108,0,100.0
+Daging Ayam,Riau,1504,1391,113,0,100.0
+Daging Ayam,Sulawesi Barat,1504,1395,109,0,100.0
+Daging Ayam,Sulawesi Selatan,1504,1394,110,0,100.0
+Daging Ayam,Sulawesi Tengah,1504,1387,117,0,100.0
+Daging Ayam,Sulawesi Tenggara,1504,1398,106,0,100.0
+Daging Ayam,Sulawesi Utara,1504,1394,110,0,100.0
+Daging Ayam,Sumatera Barat,1504,1370,134,0,100.0
+Daging Ayam,Sumatera Selatan,1504,1380,124,0,100.0
+Daging Ayam,Sumatera Utara,1504,1397,107,0,100.0
+Daging Sapi,Aceh,1504,1396,108,0,100.0
+Daging Sapi,Bali,1504,1396,108,0,100.0
+Daging Sapi,Banten,1504,1392,112,0,100.0
+Daging Sapi,Bengkulu,1504,1384,120,0,100.0
+Daging Sapi,DI Yogyakarta,1504,1396,108,0,100.0
+Daging Sapi,DKI Jakarta,1504,1388,116,0,100.0
+Daging Sapi,Gorontalo,1504,1396,108,0,100.0
+Daging Sapi,Jambi,1504,1373,131,0,100.0
+Daging Sapi,Jawa Barat,1504,1397,107,0,100.0
+Daging Sapi,Jawa Tengah,1504,1401,103,0,100.0
+Daging Sapi,Jawa Timur,1504,1401,103,0,100.0
+Daging Sapi,Kalimantan Barat,1504,1389,115,0,100.0
+Daging Sapi,Kalimantan Selatan,1504,1383,121,0,100.0
+Daging Sapi,Kalimantan Tengah,1504,1385,119,0,100.0
+Daging Sapi,Kalimantan Timur,1504,1380,124,0,100.0
+Daging Sapi,Kalimantan Utara,1504,1362,142,0,100.0
+Daging Sapi,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Daging Sapi,Kepulauan Riau,1504,1386,118,0,100.0
+Daging Sapi,Lampung,1504,1395,109,0,100.0
+Daging Sapi,Maluku,1504,1371,133,0,100.0
+Daging Sapi,Maluku Utara,1504,1377,127,0,100.0
+Daging Sapi,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Daging Sapi,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Daging Sapi,Papua,1504,1394,110,0,100.0
+Daging Sapi,Papua Barat,1504,1396,108,0,100.0
+Daging Sapi,Riau,1504,1391,113,0,100.0
+Daging Sapi,Sulawesi Barat,1504,1395,109,0,100.0
+Daging Sapi,Sulawesi Selatan,1504,1394,110,0,100.0
+Daging Sapi,Sulawesi Tengah,1504,1387,117,0,100.0
+Daging Sapi,Sulawesi Tenggara,1504,1398,106,0,100.0
+Daging Sapi,Sulawesi Utara,1504,1394,110,0,100.0
+Daging Sapi,Sumatera Barat,1504,1370,134,0,100.0
+Daging Sapi,Sumatera Selatan,1504,1380,124,0,100.0
+Daging Sapi,Sumatera Utara,1504,1397,107,0,100.0
+Gula Pasir,Aceh,1504,1396,108,0,100.0
+Gula Pasir,Bali,1504,1396,108,0,100.0
+Gula Pasir,Banten,1504,1392,112,0,100.0
+Gula Pasir,Bengkulu,1504,1384,120,0,100.0
+Gula Pasir,DI Yogyakarta,1504,1396,108,0,100.0
+Gula Pasir,DKI Jakarta,1504,1388,116,0,100.0
+Gula Pasir,Gorontalo,1504,1396,108,0,100.0
+Gula Pasir,Jambi,1504,1373,131,0,100.0
+Gula Pasir,Jawa Barat,1504,1397,107,0,100.0
+Gula Pasir,Jawa Tengah,1504,1401,103,0,100.0
+Gula Pasir,Jawa Timur,1504,1401,103,0,100.0
+Gula Pasir,Kalimantan Barat,1504,1389,115,0,100.0
+Gula Pasir,Kalimantan Selatan,1504,1383,121,0,100.0
+Gula Pasir,Kalimantan Tengah,1504,1385,119,0,100.0
+Gula Pasir,Kalimantan Timur,1504,1380,124,0,100.0
+Gula Pasir,Kalimantan Utara,1504,1362,142,0,100.0
+Gula Pasir,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Gula Pasir,Kepulauan Riau,1504,1386,118,0,100.0
+Gula Pasir,Lampung,1504,1395,109,0,100.0
+Gula Pasir,Maluku,1504,1371,133,0,100.0
+Gula Pasir,Maluku Utara,1504,1378,126,0,100.0
+Gula Pasir,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Gula Pasir,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Gula Pasir,Papua,1504,1394,110,0,100.0
+Gula Pasir,Papua Barat,1504,1396,108,0,100.0
+Gula Pasir,Riau,1504,1391,113,0,100.0
+Gula Pasir,Sulawesi Barat,1504,1395,109,0,100.0
+Gula Pasir,Sulawesi Selatan,1504,1394,110,0,100.0
+Gula Pasir,Sulawesi Tengah,1504,1387,117,0,100.0
+Gula Pasir,Sulawesi Tenggara,1504,1398,106,0,100.0
+Gula Pasir,Sulawesi Utara,1504,1394,110,0,100.0
+Gula Pasir,Sumatera Barat,1504,1370,134,0,100.0
+Gula Pasir,Sumatera Selatan,1504,1380,124,0,100.0
+Gula Pasir,Sumatera Utara,1504,1397,107,0,100.0
+Minyak Goreng,Aceh,1504,1396,108,0,100.0
+Minyak Goreng,Bali,1504,1396,108,0,100.0
+Minyak Goreng,Banten,1504,1392,112,0,100.0
+Minyak Goreng,Bengkulu,1504,1372,132,0,100.0
+Minyak Goreng,DI Yogyakarta,1504,1396,108,0,100.0
+Minyak Goreng,DKI Jakarta,1504,1388,116,0,100.0
+Minyak Goreng,Gorontalo,1504,1396,108,0,100.0
+Minyak Goreng,Jambi,1504,1373,131,0,100.0
+Minyak Goreng,Jawa Barat,1504,1397,107,0,100.0
+Minyak Goreng,Jawa Tengah,1504,1401,103,0,100.0
+Minyak Goreng,Jawa Timur,1504,1401,103,0,100.0
+Minyak Goreng,Kalimantan Barat,1504,1389,115,0,100.0
+Minyak Goreng,Kalimantan Selatan,1504,1383,121,0,100.0
+Minyak Goreng,Kalimantan Tengah,1504,1385,119,0,100.0
+Minyak Goreng,Kalimantan Timur,1504,1380,124,0,100.0
+Minyak Goreng,Kalimantan Utara,1504,1362,142,0,100.0
+Minyak Goreng,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Minyak Goreng,Kepulauan Riau,1504,1386,118,0,100.0
+Minyak Goreng,Lampung,1504,1395,109,0,100.0
+Minyak Goreng,Maluku,1504,1371,133,0,100.0
+Minyak Goreng,Maluku Utara,1504,1378,126,0,100.0
+Minyak Goreng,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Minyak Goreng,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Minyak Goreng,Papua,1504,1394,110,0,100.0
+Minyak Goreng,Papua Barat,1504,1396,108,0,100.0
+Minyak Goreng,Riau,1504,1391,113,0,100.0
+Minyak Goreng,Sulawesi Barat,1504,1395,109,0,100.0
+Minyak Goreng,Sulawesi Selatan,1504,1394,110,0,100.0
+Minyak Goreng,Sulawesi Tengah,1504,1387,117,0,100.0
+Minyak Goreng,Sulawesi Tenggara,1504,1398,106,0,100.0
+Minyak Goreng,Sulawesi Utara,1504,1394,110,0,100.0
+Minyak Goreng,Sumatera Barat,1504,1370,134,0,100.0
+Minyak Goreng,Sumatera Selatan,1504,1380,124,0,100.0
+Minyak Goreng,Sumatera Utara,1504,1397,107,0,100.0
+Telur Ayam,Aceh,1504,1396,108,0,100.0
+Telur Ayam,Bali,1504,1396,108,0,100.0
+Telur Ayam,Banten,1504,1392,112,0,100.0
+Telur Ayam,Bengkulu,1504,1384,120,0,100.0
+Telur Ayam,DI Yogyakarta,1504,1396,108,0,100.0
+Telur Ayam,DKI Jakarta,1504,1388,116,0,100.0
+Telur Ayam,Gorontalo,1504,1396,108,0,100.0
+Telur Ayam,Jambi,1504,1373,131,0,100.0
+Telur Ayam,Jawa Barat,1504,1397,107,0,100.0
+Telur Ayam,Jawa Tengah,1504,1401,103,0,100.0
+Telur Ayam,Jawa Timur,1504,1401,103,0,100.0
+Telur Ayam,Kalimantan Barat,1504,1389,115,0,100.0
+Telur Ayam,Kalimantan Selatan,1504,1383,121,0,100.0
+Telur Ayam,Kalimantan Tengah,1504,1385,119,0,100.0
+Telur Ayam,Kalimantan Timur,1504,1380,124,0,100.0
+Telur Ayam,Kalimantan Utara,1504,1362,142,0,100.0
+Telur Ayam,Kepulauan Bangka Belitung,1504,1384,120,0,100.0
+Telur Ayam,Kepulauan Riau,1504,1386,118,0,100.0
+Telur Ayam,Lampung,1504,1395,109,0,100.0
+Telur Ayam,Maluku,1504,1371,133,0,100.0
+Telur Ayam,Maluku Utara,1504,1378,126,0,100.0
+Telur Ayam,Nusa Tenggara Barat,1504,1394,110,0,100.0
+Telur Ayam,Nusa Tenggara Timur,1504,1388,116,0,100.0
+Telur Ayam,Papua,1504,1394,110,0,100.0
+Telur Ayam,Papua Barat,1504,1396,108,0,100.0
+Telur Ayam,Riau,1504,1391,113,0,100.0
+Telur Ayam,Sulawesi Barat,1504,1395,109,0,100.0
+Telur Ayam,Sulawesi Selatan,1504,1394,110,0,100.0
+Telur Ayam,Sulawesi Tengah,1504,1387,117,0,100.0
+Telur Ayam,Sulawesi Tenggara,1504,1398,106,0,100.0
+Telur Ayam,Sulawesi Utara,1504,1394,110,0,100.0
+Telur Ayam,Sumatera Barat,1504,1370,134,0,100.0
+Telur Ayam,Sumatera Selatan,1504,1380,124,0,100.0
+Telur Ayam,Sumatera Utara,1504,1397,107,0,100.0

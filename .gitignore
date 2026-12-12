@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Berkas besar yang bisa dibuat ulang dari pipeline
+data/processed/pihps_clean_long.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
